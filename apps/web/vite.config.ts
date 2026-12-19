@@ -5,6 +5,8 @@ import react from '@vitejs/plugin-react';
 const apiTarget = process.env.API_URL ?? 'http://localhost:3000';
 
 export default defineConfig({
+  // Set BASE_PATH=/pulsewatch/ when hosting under a sub-path (GitHub Pages demo).
+  base: process.env.BASE_PATH ?? '/',
   plugins: [react()],
   server: {
     port: 5173,
