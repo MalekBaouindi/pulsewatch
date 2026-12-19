@@ -16,6 +16,9 @@ An open-source, self-hostable uptime monitor with beautiful public status pages.
 ![Docker](https://img.shields.io/badge/Docker-ready-2496ed?logo=docker&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
+**[Live demo](https://malekbaouindi.github.io/pulsewatch/)** (sample data, runs entirely in your browser:
+sign in with any email and password, or open the [public status page](https://malekbaouindi.github.io/pulsewatch/s/demo))
+
 <br />
 
 <img src="docs/screenshots/landing-dark.png" alt="PulseWatch landing page" width="860" />
@@ -144,6 +147,8 @@ cd apps/web && npm install && npm run dev
 ```
 
 No back end handy? The UI has a mock mode with realistic sample data: `cd apps/web && npm run dev:mock`.
+The [live demo](https://malekbaouindi.github.io/pulsewatch/) is that mock build, published with
+`BASE_PATH=/pulsewatch/ npm run build:mock`.
 
 Tests: `npm test` inside `apps/api` or `apps/web`. The API integration tests start their own throwaway
 PostgreSQL, so no database setup is needed.
