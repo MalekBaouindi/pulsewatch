@@ -1,0 +1,142 @@
+/* ==========================================================================
+   Design tokens. Dark is the default, light overrides under [data-theme='light'].
+   ========================================================================== */
+:root {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+
+  /* spacing scale (4px base) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-10: 40px;
+  --s-12: 48px;
+  --s-16: 64px;
+  --s-20: 80px;
+
+  /* radii */
+  --r-xs: 6px;
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+  --r-pill: 999px;
+
+  /* type scale */
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.8125rem;
+  --fs-md: 0.9375rem;
+  --fs-lg: 1.0625rem;
+  --fs-xl: 1.375rem;
+  --fs-2xl: 1.75rem;
+  --fs-3xl: clamp(2rem, 1.4rem + 2.2vw, 2.75rem);
+  --fs-hero: clamp(2.5rem, 1.3rem + 5vw, 4.5rem);
+
+  /* brand */
+  --brand-1: #7c5cff;
+  --brand-2: #22d3ee;
+  --grad-brand: linear-gradient(120deg, var(--brand-1), var(--brand-2));
+  --grad-btn: linear-gradient(135deg, #6240ff 0%, #0a73a6 100%);
+
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur: 180ms;
+  --header-h: 60px;
+  --content-w: 1160px;
+}
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #060913;
+  --bg-2: #0a1020;
+  --surface: rgba(255, 255, 255, 0.04);
+  --surface-2: rgba(255, 255, 255, 0.07);
+  --surface-3: rgba(255, 255, 255, 0.1);
+  --surface-solid: #0e1428;
+  --overlay: rgba(3, 6, 14, 0.74);
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --hairline: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  --text: #eef1f9;
+  --text-2: #aeb8cc;
+  --text-3: #8695ad;
+  --accent: #8cc4ff;
+  --accent-strong: #b6d9ff;
+
+  --up: #34d399;
+  --up-text: #4fe0ae;
+  --up-soft: rgba(52, 211, 153, 0.12);
+  --up-line: rgba(52, 211, 153, 0.35);
+  --warn: #fbbf24;
+  --warn-text: #fcd34d;
+  --warn-soft: rgba(251, 191, 36, 0.12);
+  --warn-line: rgba(251, 191, 36, 0.35);
+  --down: #f87171;
+  --down-text: #fca5a5;
+  --down-soft: rgba(248, 113, 113, 0.13);
+  --down-line: rgba(248, 113, 113, 0.4);
+  --nodata: rgba(255, 255, 255, 0.13);
+  --paused: #94a3b8;
+
+  --focus: #9bb4ff;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.05) inset, 0 16px 40px -12px rgba(0, 0, 0, 0.55);
+  --shadow-pop: 0 24px 80px -12px rgba(0, 0, 0, 0.7), 0 0 0 1px var(--border-strong);
+  --glow-brand: 0 0 80px -10px rgba(124, 92, 255, 0.35);
+  --grid-line: rgba(255, 255, 255, 0.045);
+  --noise-opacity: 0.05;
+  --blob-1: rgba(124, 92, 255, 0.22);
+  --blob-2: rgba(34, 211, 238, 0.14);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f4f6fb;
+  --bg-2: #e9edf6;
+  --surface: rgba(255, 255, 255, 0.82);
+  --surface-2: #eef1f8;
+  --surface-3: #e3e8f3;
+  --surface-solid: #ffffff;
+  --overlay: rgba(12, 18, 36, 0.5);
+  --border: rgba(15, 23, 42, 0.1);
+  --border-strong: rgba(15, 23, 42, 0.22);
+  --hairline: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+  --text: #0b1220;
+  --text-2: #435069;
+  --text-3: #58667f;
+  --accent: #1d4ed8;
+  --accent-strong: #1e3a8a;
+
+  --up: #059669;
+  --up-text: #047857;
+  --up-soft: rgba(5, 150, 105, 0.1);
+  --up-line: rgba(5, 150, 105, 0.35);
+  --warn: #d97706;
+  --warn-text: #9a5205;
+  --warn-soft: rgba(217, 119, 6, 0.11);
+  --warn-line: rgba(217, 119, 6, 0.4);
+  --down: #dc2626;
+  --down-text: #b91c1c;
+  --down-soft: rgba(220, 38, 38, 0.09);
+  --down-line: rgba(220, 38, 38, 0.38);
+  --nodata: rgba(15, 23, 42, 0.12);
+  --paused: #64748b;
+
+  --focus: #3b5bdb;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.08);
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.06), 0 12px 32px -14px rgba(30, 41, 80, 0.18);
+  --shadow-pop: 0 24px 70px -14px rgba(15, 23, 42, 0.35), 0 0 0 1px var(--border-strong);
+  --glow-brand: 0 0 80px -20px rgba(124, 92, 255, 0.35);
+  --grid-line: rgba(15, 23, 42, 0.055);
+  --noise-opacity: 0.035;
+  --blob-1: rgba(124, 92, 255, 0.14);
+  --blob-2: rgba(34, 211, 238, 0.14);
+  /* darker ends keep gradient text above 4.5:1 on the light background */
+  --grad-brand: linear-gradient(120deg, #5b3df5, #0a75a8);
+}
